@@ -1,0 +1,10 @@
+Una plataforma tecnológica orientada a la participación ciudadana necesita una base de datos 
+para almacenar la información de forma organizada y facilitar su consulta. La autenticación 
+de usuarios permite controlar quién puede ingresar y realizar determinadas acciones dentro del 
+sistema. Esto ayuda a proteger la información y evita accesos no autorizados. Además, la 
+protección de datos es fundamental para mantener la privacidad de las personas y generar 
+confianza en la comunidad. Una interfaz clara facilita el uso de la plataforma y mejora la 
+experiencia de los usuarios. La combinación de estos elementos permite un mejor seguimiento de 
+las actividades, una administración más eficiente y una participación responsable. De esta 
+manera, la plataforma puede ofrecer un servicio seguro, organizado y útil para todos los 
+integrantes de la comunidad.

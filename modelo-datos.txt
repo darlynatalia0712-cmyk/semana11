@@ -1,0 +1,26 @@
+Modelo de datos para una plataforma de jornadas de limpieza ambiental
+
+Entidad: Jornada
+
+Campos principales:
+- id
+- nombre
+- lugar
+- fecha
+- descripcion
+
+Propósito:
+Guardar la información de cada jornada de limpieza para que la comunidad pueda conocer cuándo y 
+dónde se realizará.
+
+Entidad: Participante
+
+Campos principales:
+- id
+- jornada_id
+- nombre_usuario
+- fecha_inscripcion
+
+Propósito:
+Registrar las personas inscritas en cada jornada para llevar un control de la participación y la 
+organización del evento.

@@ -1,0 +1,7 @@
+La interfaz de la plataforma tendría un formulario para registrar una nueva jornada de 
+limpieza con campos como nombre de la actividad, lugar, fecha y descripción. También mostraría 
+una lista de las jornadas programadas para que los usuarios puedan consultarlas fácilmente. Cada 
+jornada tendría un botón para confirmar la participación y un contador que indique cuántas 
+personas se han inscrito. Además, el diseño sería sencillo, organizado y fácil de utilizar 
+desde cualquier dispositivo. La información personal de los participantes no se mostraría 
+públicamente para proteger su privacidad.
